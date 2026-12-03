@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى حودة ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700;900&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ background:
+ radial-gradient(ellipse at 50% 0%,#302116,transparent 55%),
+ #080706;
+ color:#f1d69a;
+ font-family:'Cairo',sans-serif;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:25px 12px;
+ overflow-x:hidden;
+}
+
+#stars{
+ position:fixed;
+ inset:0;
+ background-image:radial-gradient(#d8b46b 1px,transparent 1px);
+ background-size:50px 50px;
+ opacity:.2;
+ pointer-events:none;
+ animation:stars 30s linear infinite;
+}
+
+@keyframes stars{
+ to{background-position:150px 150px}
+}
+
+.container{
+ position:relative;
+ z-index:2;
+ width:100%;
+ max-width:540px;
+ padding:30px 22px;
+ background:rgba(19,15,11,.92);
+ border:1px solid #a77c40;
+ border-radius:24px;
+ box-shadow:0 0 45px #b58b4522;
+ text-align:center;
+}
+
+.crown{
+ font-size:48px;
+ animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-10px)}
+}
+
+h1{
+ font-family:'Amiri',serif;
+ font-size:36px;
+ color:#f1d08a;
+ text-shadow:0 0 20px #c79b4c66;
+ margin:10px 0;
+}
+
+.subtitle{
+ color:#a99169;
+ font-size:12px;
+ letter-spacing:3px;
+}
+
+.line{
+ width:100px;
+ height:1px;
+ background:#b9914d;
+ margin:20px auto;
+}
+
+.intro{
+ color:#d7c4a4;
+ line-height:2;
+}
+
+button{
+ border:1px solid #d3ae69;
+ border-radius:30px;
+ padding:13px 28px;
+ background:linear-gradient(135deg,#f0d395,#a77a38);
+ color:#211506;
+ font-family:'Cairo';
+ font-weight:900;
+ font-size:15px;
+ cursor:pointer;
+ margin-top:20px;
+}
+
+#poem{
+ display:none;
+ margin-top:25px;
+ animation:show 1.5s ease;
+}
+
+.verse{
+ font-family:'Amiri',serif;
+ font-size:23px;
+ line-height:2.1;
+ color:#f1dfbc;
+ margin:12px 0;
+ opacity:0;
+ animation:verseShow 1.3s forwards;
+}
+
+.verse:nth-child(1){animation-delay:.5s}
+.verse:nth-child(2){animation-delay:2s}
+.verse:nth-child(3){animation-delay:3.5s}
+.verse:nth-child(4){animation-delay:5s}
+.verse:nth-child(5){animation-delay:6.5s}
+.verse:nth-child(6){animation-delay:8s}
+
+@keyframes verseShow{
+ to{opacity:1;transform:translateY(0)}
+ from{opacity:0;transform:translateY(15px)}
+}
+
+@keyframes show{
+ from{opacity:0}
+ to{opacity:1}
+}
+
+.signature{
+ margin-top:35px;
+ padding-top:20px;
+ border-top:1px solid #5b4528;
+ color:#d6b77c;
+ line-height:2;
+}
+
+.signature strong{
+ display:block;
+ font-family:'Amiri';
+ font-size:25px;
+ color:#f2d18d;
+}
+
+footer{
+ margin-top:25px;
+ font-size:11px;
+ color:#88704b;
+}
+</style>
+</head>
+
+<body>
+<div id="stars"></div>
+
+<main class="container">
+ <div class="crown">♛</div>
+
+ <div class="subtitle">A BROTHER BY DESTINY</div>
+
+ <h1>إلى حودة ❤️</h1>
+
+ <div class="line"></div>
+
+ <p class="intro">
+ مش كل أخ بيكون من نفس الدم...
+ فيه أخ بتختاره الأيام وتهديهولك الحياة.
+ <br>
+ ودي رسالة مخصوص ليك 🥹
+ </p>
+
+ <button onclick="openLetter()" id="open">
+ افتح رسالتك يا أخويا ❤️
+ </button>
+
+ <section id="poem">
+
+  <div class="line"></div>
+
+  <p class="verse">لا تثق في شمس الشتاء ، ولا في قلب النساء</p>
+
+  <p class="verse">ولا في الدنيا فإنها دار فناء ولكن ثق</p>
+
+  <p class="verse">في أخ لم تلده أمك ، ولكن ولدته لك الأيام</p>
+
+  <p class="verse">ألف</p>
+
+  <p class="verse">فإذا كان أجمل ما في الورد الرحيق</p>
+
+  <p class="verse">فإن أجمل ما في الدنيا صديق !</p>
+
+  <div class="signature">
+   إلى أخٍ لم تلده أمي
+   <strong>حــــودة ❤️</strong>
+   أخويا وصاحبي وسندي
+   <br>
+   <span>𝓐</span>
+  </div>
+
+ </section>
+
+ <footer>MADE WITH BROTHERHOOD ♛</footer>
+</main>
+
+<script>
+function openLetter(){
+ document.getElementById('poem').style.display='block';
+ document.getElementById('open').style.display='none';
+}
+</script>
+</body>
+</html>
